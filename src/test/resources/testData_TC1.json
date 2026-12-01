@@ -1,0 +1,10 @@
+[
+  {
+    "email":"user!@yahoo.com",
+    "password": "password1"
+  },
+  {
+    "email":"user!@google.com",
+    "password": "password2"
+  }
+]

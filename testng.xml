@@ -1,0 +1,13 @@
+<suite name = "TestSuite" parallel="methods" thread-count="3">
+    <test name = "RegressionTests">
+        <classes>
+            <class name = "tests.FrameworkBuildDataDrivenTest" />
+        </classes>
+    </test>
+    <test name = "SmokeTests">
+        <classes>
+            <class name = "tests.MoreUIValidations"/>
+            <class name = "tests.UIValidationContinuedTest"/>
+        </classes>
+    </test>
+</suite>

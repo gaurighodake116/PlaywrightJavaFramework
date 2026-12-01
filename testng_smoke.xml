@@ -1,0 +1,13 @@
+<suite name = "TestSuite" verbose = "1" parallel="methods" thread-count="3">
+    <test name = "RegressionTests">
+        <groups>
+            <run>
+                <include name = "smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name = "tests.MoreUIValidations"/>
+            <class name = "tests.UIValidationContinuedTest"/>
+        </classes>
+    </test>
+</suite>
