@@ -39,7 +39,7 @@ public class BaseTest {
         }
         else{
             browser = playwright.chromium()
-                    .launch(new BrowserType.LaunchOptions().setHeadless(false));
+                    .launch();
         }
 
         page = browser.newPage();
